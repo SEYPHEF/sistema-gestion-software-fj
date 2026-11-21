@@ -9,10 +9,7 @@ El proyecto implementa una aplicación orientada a objetos sin el uso de bases d
 
 ## 👥 Integrantes del Grupo
 - Álvaro José Rubio Mejía
-- [Nombre de Integrante 2 (si aplica)]
-- [Nombre de Integrante 3 (si aplica)]
-- [Nombre de Integrante 4 (si aplica)]
-- [Nombre de Integrante 5 (si aplica)]
+- Samuel Elias Camaño Vergara
 
 ## 🛠️ Arquitectura y Características Técnicas
 - **Programación Orientada a Objetos (POO):** Uso de clases abstractas (`EntidadSistema`, `Servicio`), herencia, polimorfismo en el cálculo de costos y encapsulamiento estricto mediante `@property` y `@setter`.
